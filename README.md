@@ -14,6 +14,8 @@ apps/maskfall/        # 🛸 마스크폴 MASKFALL 소개 + 게시판 (board=mas
 apps/maskfall/tune/   # 마스크폴 난이도 단계 관리(관리자 암호, noindex) — docs/마스크폴-난이도-설정.md
 apps/board.js         # 앱별 게시판 공용 코드 — 페이지의 <body data-board="앱"> 로 게시판을 고른다
 apps/site.css, site.js, img/  # 공용 스타일 · 방문 수 · 앱 아이콘
+apps/screenshots.js   # 앱 스크린샷 확대 보기 (이전·다음, 방향키, Esc)
+apps/img/screenshots/ # Google Play 등록 스크린샷을 앱별 WebP로 저장 — docs/앱-스크린샷.md
 nowplayingcd/index.html  # Now Playing CD 영어 소개·설명서 (앱 영어 화면의 About 링크)
 nowplayingcd/ja/, es/    # 같은 글의 일본어 · 스페인어 (앱 일본어 · 스페인어 화면의 링크, 1.9부터)
 dev/index.html        # 옛 '돈지랄 앱 게시판' 주소 → 앱 페이지로 옮겨 줌 (앱에 박힌 /dev/?post=68 · 130 링크용)

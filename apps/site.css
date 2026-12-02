@@ -57,8 +57,31 @@ a{color:var(--blue)}
 .links a.main{background:var(--accent);border-color:var(--accent);color:#fff}
 .links a:hover{filter:brightness(1.12)}
 h2.sec{font-size:16px;margin:22px 4px 10px}
+/* ---------- 앱 스크린샷 ---------- */
+.screenshots{margin-bottom:14px;min-width:0}
+.screenshots h2{font-size:18px;margin-bottom:6px}
+.screenshots .screenshot-hint{font-size:14px;line-height:1.6;color:var(--sub);margin-bottom:14px}
+.screenshot-list{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x proximity;overscroll-behavior-x:contain;padding:2px 2px 12px;scrollbar-color:var(--accent) var(--card2)}
+.screenshot-list:focus-visible,.screenshot-link:focus-visible{outline:2px solid var(--accent2);outline-offset:3px}
+.screenshot-item{flex:0 0 220px;min-width:0;scroll-snap-align:start}
+.screenshot-link{display:block;border-radius:12px;overflow:hidden;border:1px solid var(--line);background:#0b0e20;cursor:zoom-in}
+.screenshot-link:hover{border-color:var(--accent2)}
+.screenshot-link img{display:block;width:100%;height:auto;aspect-ratio:9/16;object-fit:contain}
+.screenshot-item figcaption{font-size:14px;line-height:1.5;margin-top:8px;color:#d7dbf5}
+body.screenshot-open{overflow:hidden}
+.screenshot-dialog{margin:auto;width:fit-content;max-width:calc(100% - 24px);max-height:calc(100% - 24px);padding:16px;background:var(--card);color:var(--txt);border:1px solid var(--line);border-radius:16px;overflow:auto}
+.screenshot-dialog::backdrop{background:#050714eF}
+.screenshot-dialog header,.screenshot-dialog footer{display:flex;align-items:center;justify-content:space-between;gap:16px;margin:0}
+.screenshot-dialog h2{font-size:16px}
+.screenshot-dialog button{font-size:14px;padding:8px 12px;border:1px solid var(--line);border-radius:9px;background:var(--card2);color:var(--txt);cursor:pointer}
+.screenshot-dialog button:focus-visible{outline:2px solid var(--accent2);outline-offset:2px}
+.screenshot-dialog button:disabled{opacity:.4;cursor:default}
+.screenshot-dialog figure{margin:12px 0}
+.screenshot-dialog img{display:block;width:auto;height:auto;max-width:100%;max-height:calc(100vh - 220px);max-height:calc(100dvh - 220px);margin:auto;object-fit:contain}
+.screenshot-dialog figcaption{font-size:14px;line-height:1.5;text-align:center;margin-top:10px;max-width:600px}
+.screenshot-dialog .screenshot-position{font-size:14px;color:var(--sub)}
 /* 글을 읽거나 쓰는 동안엔 소개를 접어 글이 바로 보이게 */
-body.reading .intro,body.reading h2.sec{display:none}
+body.reading .intro,body.reading .screenshots,body.reading h2.sec{display:none}
 
 /* ---------- 게시판 (board.js) ---------- */
 #board{scroll-margin-top:48px} /* 게시판으로 돌아올 때 위의 '게시판' 제목까지 보이게 */
@@ -125,5 +148,6 @@ footer a{color:var(--sub);text-decoration:none;margin:0 6px}
   .card{padding:14px;border-radius:14px}
   .hero img{width:60px;height:60px;border-radius:15px}
   .hero h1{font-size:22px}
+  .screenshot-item{flex-basis:min(72vw,220px)}
   .thumb{width:44px;height:44px}
 }
