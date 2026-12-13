@@ -6,8 +6,9 @@
 
 ## 페이지 구성
 ```
-index.html            # 홈 — 게임 아이디어 배너 + 앱 목록 (참교육 · Now Playing CD · 마스크폴)
+index.html            # 홈 — 게임 아이디어 · 고민 상담 배너 + 앱 목록 (참교육 · Now Playing CD · 마스크폴)
 ideas/                # 💡 게임 아이디어 게시판 (board=ideas, 분류는 페이지의 window.BOARD_CATS)
+counsel/              # 🫂 고민 상담 게시판 (board=counsel, 무료 상담 · 어떤 언어든 · 새 글은 application.yml 의 app.notify.counsel-email-to 로도 메일)
 apps/chamedu/         # 🛡️ 참교육 소개 + 게시판 (board=chamedu)
 apps/nowplayingcd/    # 💿 Now Playing CD 소개 + 게시판 (board=nowplayingcd)
 apps/maskfall/        # 🛸 마스크폴 MASKFALL 소개 + 게시판 (board=maskfall)

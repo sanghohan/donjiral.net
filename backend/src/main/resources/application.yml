@@ -63,6 +63,7 @@ app:
     reserved-authors: 돈지랄               # 쉼표로 여러 개 가능. 예: 돈지랄,관리자
   notify:
     email-to: ${NOTIFY_EMAIL_TO:}         # 알림 받을 주소(쉼표로 여러 개). 비우면 알림 꺼짐
+    counsel-email-to: ddamman80@naver.com   # 고민 상담(board=counsel) 새 글을 추가로 받을 주소(쉼표로 여러 개)
     max-per-hour: 30                      # 도배 대비 시간당 최대 알림 수
     site-base-url: https://www.donjiral.net
   maskfall:

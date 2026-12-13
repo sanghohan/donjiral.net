@@ -1,5 +1,6 @@
 /* 앱별 게시판 — 앱 페이지의 <body data-board="앱"> 와 <div id="board"> 에 붙는다.
    글은 api.donjiral.net 의 게시판(board=앱) 에 저장된다. 마크다운(marked + DOMPurify), 코드 강조(highlight.js) 는 페이지가 먼저 불러온다.
+   분류는 window.BOARD_CATS, 내용 칸 안내 글은 window.BOARD_PLACEHOLDER 로 페이지가 바꿀 수 있다 (/ideas/, /counsel/).
    글 바로가기 주소: /apps/<앱>/?post=번호 (앱 등에서 소개·설명서 글로 바로 연결) */
 (function(){
 const $=s=>document.querySelector(s),$$=s=>document.querySelectorAll(s);
@@ -16,6 +17,8 @@ const CATS=window.BOARD_CATS||[   // 페이지가 window.BOARD_CATS 로 분류�
 ];
 const catName=k=>(CATS.find(c=>c.k===k)||{n:'기타',e:'📱'});
 let filter='전체';
+// 내용 칸 안내 글 — 페이지가 window.BOARD_PLACEHOLDER 로 바꿀 수 있다 (예: /counsel/)
+const CONTENT_PH=window.BOARD_PLACEHOLDER||"## 제목\n설명...\n\n```python\nprint('hello')\n```";
 
 // 검색창과 글쓰기 칸을 각자 <form> 으로 나누고 autocomplete 를 끈다. 폼 없이 비밀번호 칸과 한데 섞여 있으면
 // 크롬 비밀번호 관리자가 첫 글자 칸(검색창)을 아이디 칸으로 보고 저장된 아이디를 채워, 목록이 그 글자로 걸러졌다.
@@ -51,7 +54,7 @@ $('#board').innerHTML=`
     <div id="uploadState" class="note"></div>
     <input id="wMedia" autocomplete="off" placeholder="https://... (jpg, png, mp4, youtube 링크)" style="margin-top:6px">
     <label>내용 — <b>마크다운</b> 지원 (코드는 \`\`\`언어 로 감싸면 색상 강조)</label>
-    <textarea id="wContent" placeholder="## 제목&#10;설명...&#10;&#10;\`\`\`python&#10;print('hello')&#10;\`\`\`"></textarea>
+    <textarea id="wContent"></textarea>
     <label>비밀번호 — 수정/삭제할 때 필요해요</label>
     <input id="wPassword" type="password" autocomplete="new-password" placeholder="글 비밀번호">
     <div class="toolbar" style="margin-top:14px;margin-bottom:0">
@@ -59,6 +62,8 @@ $('#board').innerHTML=`
       <button class="btn sec" type="button" id="cancelBtn">취소</button>
     </div>
   </form>`;
+
+$('#wContent').placeholder=CONTENT_PH;
 
 /* ---------- 데이터 계층 ---------- */
 const LS='board_'+BOARD+'_v1';

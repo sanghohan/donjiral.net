@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>고민 상담 게시판 · donjiral</title>
+<meta name="description" content="혼자 끙끙 앓던 고민을 익명으로 털어놓으세요. 돈지랄이 무료로 상담해 드려요. 어떤 언어로 써도 괜찮아요.">
+<link rel="canonical" href="https://www.donjiral.net/counsel/">
+<meta property="og:title" content="고민 상담 게시판 · donjiral">
+<meta property="og:description" content="말 못 한 고민, 익명으로 털어놓으세요 — 무료로 상담해 드려요. 어떤 언어로 써도 괜찮아요.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.donjiral.net/counsel/">
+<meta name="robots" content="index,follow">
+<link rel="icon" href="/apps/img/counsel.svg">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/github-dark.min.css">
+<link rel="stylesheet" href="/apps/site.css?v=20261024">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/marked/12.0.2/marked.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/dompurify/3.1.5/purify.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/highlight.min.js"></script>
+<script>window.BOARD_CATS=[{k:'worry',n:'고민 상담',e:'🫂'},{k:'notice',n:'공지사항',e:'📢'}];
+window.BOARD_PLACEHOLDER='어떤 일이 있었는지, 지금 마음이 어떤지 편하게 적어 주세요.\n어떤 언어로 써도 괜찮아요. Any language is welcome.';</script>
+</head>
+<body data-board="counsel">
+<div class="wrap">
+  <header class="top">
+    <a class="brand" href="/">donjiral<span>돈지랄의 앱</span></a>
+    <nav class="nav">
+      <a href="/apps/chamedu/"><img src="/apps/img/chamedu.png" alt="">참교육</a>
+      <a href="/apps/nowplayingcd/"><img src="/apps/img/nowplayingcd.png" alt="">Now Playing CD</a>
+      <a href="/apps/maskfall/"><img src="/apps/img/maskfall.png" alt="">MASKFALL</a>
+      <a href="/ideas/"><img src="/apps/img/ideas.svg" alt="">게임 아이디어</a>
+      <a href="/counsel/" aria-current="page"><img src="/apps/img/counsel.svg" alt="">고민 상담</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <img src="/apps/img/counsel.svg" alt="">
+    <div>
+      <h1>고민 상담 게시판</h1>
+      <p class="tag">말 못 한 고민, 익명으로 털어놓으세요 — <b>무료로 상담해 드려요</b></p>
+      <div class="chips"><span class="chip hi">무료 상담</span><span class="chip">익명으로 글쓰기</span><span class="chip">어떤 언어든 OK</span></div>
+    </div>
+  </section>
+
+  <section class="card intro">
+    <h2>이렇게 해요</h2>
+    <ol>
+      <li><b>🫂 고민 상담</b>으로 고민을 올려요. 닉네임을 비워 두면 <b>익명</b>으로 올라가요</li>
+      <li>글이 올라오면 돈지랄에게 바로 알림이 가요. 읽고 <b>댓글로 상담</b>해 드려요 — <b>무료</b>예요. 돈을 받지 않아요</li>
+      <li>다른 사람 고민에도 <b>댓글</b>로 경험이나 생각을 나눠 주세요. 공감하면 <b>❤ 좋아요</b>를 눌러요</li>
+      <li>글 비밀번호를 기억해 두면 나중에 <b>수정·삭제</b>할 수 있어요</li>
+    </ol>
+
+    <h2 lang="en">Any language is welcome</h2>
+    <p>한국어가 아니어도 괜찮아요. 편한 언어로 써 주세요.<br>
+      <span lang="en">Write in whatever language you are comfortable with.</span> ·
+      <span lang="ja">どの言語で書いても大丈夫です。</span> ·
+      <span lang="zh">用任何语言写都可以。</span> ·
+      <span lang="es">Puedes escribir en cualquier idioma.</span></p>
+
+    <h2>서로 지켜요</h2>
+    <ul>
+      <li>댓글은 <b>판단·훈계보다 공감 먼저</b>. 비난·조롱·광고 글은 지워요</li>
+      <li>실명, 연락처, 학교·회사 이름처럼 <b>누구인지 알 수 있는 내용은 쓰지 말아 주세요</b> — 내 것도, 남의 것도요</li>
+      <li>상담은 무료지만 전문 의료·법률·심리 상담을 대신하지는 않아요. 그런 문제는 전문가의 도움도 함께 받아 주세요</li>
+    </ul>
+
+    <p class="warn">올린 글과 댓글은 <b>누구나 볼 수 있어요</b>. 공개돼도 괜찮은 만큼만 적어 주세요.</p>
+    <p class="warn">지금 많이 힘들거나 위험하다고 느껴지면 혼자 버티지 말고 바로 연락하세요 — 자살예방 상담전화 <a href="tel:109" style="color:var(--blue)"><b>109</b></a> (24시간) · 청소년 상담 <a href="tel:1388" style="color:var(--blue)"><b>1388</b></a> · 긴급 <b>112 / 119</b>.
+      <span lang="en">Outside Korea, please call your local emergency number or crisis line.</span></p>
+  </section>
+
+  <h2 class="sec">🫂 고민 상담 게시판</h2>
+  <div id="board"></div>
+
+  <footer><a href="/privacy/">사이트 개인정보처리방침</a> · <span>© donjiral.net</span></footer>
+  <div id="visitCounter">·</div>
+</div>
+<script src="/apps/board.js"></script>
+<script src="/apps/site.js"></script>
+</body>
+</html>
