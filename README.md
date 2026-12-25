@@ -12,7 +12,7 @@ counsel/              # 🫂 고민 상담 게시판 (board=counsel, 무료 상�
 apps/chamedu/         # 🛡️ 참교육 소개 + 게시판 (board=chamedu)
 apps/nowplayingcd/    # 💿 Now Playing CD 소개 + 게시판 (board=nowplayingcd)
 apps/maskfall/        # 🛸 마스크폴 MASKFALL 소개 + 게시판 (board=maskfall)
-apps/docchange/       # 📄 문서바꿈 소개 + 게시판 (board=docchange)
+apps/docchange/       # 📄 닥체인저 소개 + 게시판 (board=docchange)
 apps/maskfall/tune/   # 마스크폴 난이도 단계 관리(관리자 암호, noindex) — docs/마스크폴-난이도-설정.md
 apps/board.js         # 앱별 게시판 공용 코드 — 페이지의 <body data-board="앱"> 로 게시판을 고른다
 apps/site.css, site.js, img/  # 공용 스타일 · 방문 수 · 앱 아이콘
@@ -27,7 +27,7 @@ pension/index.html    # 💰 연금복권720+ 번호 생성기 (자동·반자�
 pingpong/index.html   # 🏓 탁구 커뮤니티
 privacy/index.html    # 개인정보처리방침
 privacy/nowplayingcd/ # Now Playing CD(안드로이드 앱) 개인정보처리방침 — 플레이 스토어 등록용
-privacy/docchange/    # 문서바꿈(안드로이드 앱 com.docchange.app) 개인정보처리방침 — 플레이 스토어 등록용
+privacy/docchange/    # 닥체인저(안드로이드 앱 com.byteandbox.docchange) 개인정보처리방침 — 플레이 스토어 등록용
 backend/              # 탁구 백엔드 (docs/탁구백엔드-배포가이드.md 참고)
 docs/                 # 설정/배포 문서
 ```
